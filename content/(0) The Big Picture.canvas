@@ -1,0 +1,29 @@
+{
+	"nodes":[
+		{"id":"9f04dc48fc4406de","type":"file","file":"(2) Data for Detection.md","x":760,"y":-200,"width":400,"height":400},
+		{"id":"1ec77078626cb7fd","type":"file","file":"(1) Principles for Detection.md","x":40,"y":-200,"width":400,"height":400},
+		{"id":"4fbb18d17596d955","type":"file","file":"(0.0) The Problem.md","x":-680,"y":-200,"width":400,"height":400},
+		{"id":"9fe3e313bed03847","type":"file","file":"(3) Methods for Detection.md","x":1480,"y":-200,"width":400,"height":400},
+		{"id":"0f11df4c80449e50","type":"file","file":"(4) Evaluating Detection Performance.md","x":2200,"y":-200,"width":400,"height":400},
+		{"id":"1e7e486860fb70bb","type":"file","file":"(5) Building a Detector.md","x":2920,"y":-200,"width":400,"height":400},
+		{"id":"f14ca74fec373ddf","type":"file","file":"(2.2) Response Paradata.md","x":760,"y":520,"width":400,"height":400},
+		{"id":"4e0e38db804c11bd","type":"file","file":"(2.1) Response Data.md","x":320,"y":520,"width":400,"height":400},
+		{"id":"a9595e48211da6d0","type":"file","file":"(2.3) Response Metadata.md","x":1200,"y":520,"width":400,"height":400},
+		{"id":"3a45ca20831b1bd8","type":"file","file":"(0.1) Industry Work on the Problem.md","x":-480,"y":520,"width":400,"height":400},
+		{"id":"b3d52a96b677d8a8","type":"file","file":"(0.2) SOTA in Industry AI Response Detection.md","x":-480,"y":1080,"width":400,"height":400},
+		{"id":"69db2308e25cffee","x":-920,"y":520,"width":400,"height":400,"type":"file","file":"(0.3) Related Problems.md"}
+	],
+	"edges":[
+		{"id":"df100b56f9722ec6","fromNode":"4fbb18d17596d955","fromSide":"right","toNode":"1ec77078626cb7fd","toSide":"left"},
+		{"id":"ffcb1be30fe8255d","fromNode":"1ec77078626cb7fd","fromSide":"right","toNode":"9f04dc48fc4406de","toSide":"left"},
+		{"id":"f0c9edc6c254eaf0","fromNode":"9f04dc48fc4406de","fromSide":"right","toNode":"9fe3e313bed03847","toSide":"left"},
+		{"id":"490a82aad6153dd4","fromNode":"9fe3e313bed03847","fromSide":"right","toNode":"0f11df4c80449e50","toSide":"left"},
+		{"id":"5064a8e72c73ed36","fromNode":"0f11df4c80449e50","fromSide":"right","toNode":"1e7e486860fb70bb","toSide":"left"},
+		{"id":"2006e91ae4029c0b","fromNode":"4fbb18d17596d955","fromSide":"bottom","toNode":"3a45ca20831b1bd8","toSide":"top"},
+		{"id":"3a96735f6c4987ad","fromNode":"3a45ca20831b1bd8","fromSide":"bottom","toNode":"b3d52a96b677d8a8","toSide":"top"},
+		{"id":"10a764bfbb76806e","fromNode":"9f04dc48fc4406de","fromSide":"bottom","toNode":"4e0e38db804c11bd","toSide":"top"},
+		{"id":"1ca699109e07a4d2","fromNode":"9f04dc48fc4406de","fromSide":"bottom","toNode":"f14ca74fec373ddf","toSide":"top"},
+		{"id":"a84b6c88c34f323f","fromNode":"9f04dc48fc4406de","fromSide":"bottom","toNode":"a9595e48211da6d0","toSide":"top"},
+		{"id":"5b783f10257fabb2","fromNode":"4fbb18d17596d955","fromSide":"bottom","toNode":"69db2308e25cffee","toSide":"top"}
+	]
+}

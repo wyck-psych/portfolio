@@ -157,8 +157,10 @@ plugins:
     options: 
       localGraph:
         depth: -1
+        enableRadial: false
       globalGraph:
         depth: -1
+        enableRadial: false
     layout:
       position: right
       priority: 10
