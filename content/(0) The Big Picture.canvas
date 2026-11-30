@@ -11,7 +11,7 @@
 		{"id":"a9595e48211da6d0","type":"file","file":"(2.3) Response Metadata.md","x":1200,"y":520,"width":400,"height":400},
 		{"id":"3a45ca20831b1bd8","type":"file","file":"(0.1) Industry Work on the Problem.md","x":-480,"y":520,"width":400,"height":400},
 		{"id":"b3d52a96b677d8a8","type":"file","file":"(0.2) SOTA in Industry AI Response Detection.md","x":-480,"y":1080,"width":400,"height":400},
-		{"id":"69db2308e25cffee","x":-920,"y":520,"width":400,"height":400,"type":"file","file":"(0.3) Related Problems.md"}
+		{"id":"69db2308e25cffee","type":"file","file":"(0.3) Related Problems.md","x":-920,"y":520,"width":400,"height":400}
 	],
 	"edges":[
 		{"id":"df100b56f9722ec6","fromNode":"4fbb18d17596d955","fromSide":"right","toNode":"1ec77078626cb7fd","toSide":"left"},
