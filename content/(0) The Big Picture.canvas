@@ -1,17 +1,17 @@
 {
 	"nodes":[
-		{"id":"9f04dc48fc4406de","type":"file","file":"(2) Data for Detection.md","x":760,"y":-200,"width":400,"height":400},
 		{"id":"1ec77078626cb7fd","type":"file","file":"(1) Principles for Detection.md","x":40,"y":-200,"width":400,"height":400},
-		{"id":"4fbb18d17596d955","type":"file","file":"(0.0) The Problem.md","x":-680,"y":-200,"width":400,"height":400},
+		{"id":"4fbb18d17596d955","type":"file","file":"(0.1) The Problem.md","x":-680,"y":-200,"width":400,"height":400},
 		{"id":"9fe3e313bed03847","type":"file","file":"(3) Methods for Detection.md","x":1480,"y":-200,"width":400,"height":400},
 		{"id":"0f11df4c80449e50","type":"file","file":"(4) Evaluating Detection Performance.md","x":2200,"y":-200,"width":400,"height":400},
-		{"id":"1e7e486860fb70bb","type":"file","file":"(5) Building a Detector.md","x":2920,"y":-200,"width":400,"height":400},
+		{"id":"1e7e486860fb70bb","type":"file","file":"(5) Building the Detector.md","x":2920,"y":-200,"width":400,"height":400},
 		{"id":"f14ca74fec373ddf","type":"file","file":"(2.2) Response Paradata.md","x":760,"y":520,"width":400,"height":400},
 		{"id":"4e0e38db804c11bd","type":"file","file":"(2.1) Response Data.md","x":320,"y":520,"width":400,"height":400},
 		{"id":"a9595e48211da6d0","type":"file","file":"(2.3) Response Metadata.md","x":1200,"y":520,"width":400,"height":400},
-		{"id":"3a45ca20831b1bd8","type":"file","file":"(0.1) Industry Work on the Problem.md","x":-480,"y":520,"width":400,"height":400},
-		{"id":"b3d52a96b677d8a8","type":"file","file":"(0.2) SOTA in Industry AI Response Detection.md","x":-480,"y":1080,"width":400,"height":400},
-		{"id":"69db2308e25cffee","type":"file","file":"(0.3) Related Problems.md","x":-920,"y":520,"width":400,"height":400}
+		{"id":"3a45ca20831b1bd8","type":"file","file":"(0.2) Industry Work on the Problem.md","x":-480,"y":520,"width":400,"height":400},
+		{"id":"b3d52a96b677d8a8","type":"file","file":"(0.3) SOTA in Industry AI Response Detection.md","x":-480,"y":1080,"width":400,"height":400},
+		{"id":"69db2308e25cffee","type":"file","file":"(0.3) Related Problems.md","x":-920,"y":520,"width":400,"height":400},
+		{"id":"9f04dc48fc4406de","type":"file","file":"(2) Data for Detection.md","x":760,"y":-200,"width":400,"height":400}
 	],
 	"edges":[
 		{"id":"df100b56f9722ec6","fromNode":"4fbb18d17596d955","fromSide":"right","toNode":"1ec77078626cb7fd","toSide":"left"},
