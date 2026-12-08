@@ -6,7 +6,7 @@
 **Extensions**
 - [[Gradient Boosting]]
 - [[Bootstrap Aggregating (Bagging)]]
-	- [[Random Forests]]
+	- [[Random Forest]]
 
 [[Decision Tree Pruning]]
 

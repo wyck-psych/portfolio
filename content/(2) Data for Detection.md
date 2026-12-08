@@ -1,3 +1,4 @@
+#Detection_Data
 
 Data for detection can be broadly categorized into response data, response paradata, and response metadata. 
 
@@ -10,7 +11,7 @@ Data for detection can be broadly categorized into response data, response parad
 This taxonomy provides a useful way of organizing the data sources that may be useful for detection. However, there are some differences in how these terms are used in the literature. Sometimes, the distinction between paradata and metadata is not made, and they are considered as one category involving data beyond the content of the responses themselves. 
 
 ---
-Next [[(2.1) Response Data]]
-Next [[(2.2) Response Paradata]]
-Next [[(2.3) Response Metadata]]
-
+[[(2.1) Response Data]]
+[[(2.2) Response Paradata]]
+[[(2.3) Response Metadata]]
+[[(3) Methods for Detection]]
