@@ -14,3 +14,5 @@ In a two-part series of articles, [(Maksymov, 2026)](https://doi.org/10.31219/os
 	- 9) **Attention check items**: Attention check items have been shown to be ineffective against AI agents, but should still be included as they can provide useful information about inattentiveness, satisficing, and speeding. 
 	- 10) **Open-ended response quality**: NLP-based tools are useful for flagging text that is likely AI-generated, but should be used cautiously. 
 	- 11) **Longitudinal consistency**: Where applicable, researchers can examine the internal consistency of responses, such as when a participant's claimed experience does not align with the content of their responses, or when their responses do not align with network information. 
+- **Design-time controls:**
+	- 

@@ -1,0 +1,8 @@
+- The authors developed a **JavaScript-based tool** for Qualtrics that logged **keystrokes**, **paste events**, and **print-screen attempts** for each item. Responses were flagged if they contained a paste event for if the final text contained more characters than logged keystrokes. Flagged responses were then reviewed by a human reviewer. 
+- **Data** came from three experimental studies (N = 928, May to July 2025) conducted using **Prolific** which compared lectures, practice with feedback, and worked examples for teaching multiple regression and introductory Python. Outcomes include a **rubric-scored open-ended test** and a **four-item situational interest scale**. Multiple regression and introductory Python were chosen because LLMs tend to be good at these topics. 
+- Participants typed a pledge not to use AI tools or search and were warned about the presence of AI detectors. Copying test questions was disabled, but pasting answers was left enabled. This is because cheaters may paraphrase if pasting is disabled, which is more difficult to detect. 
+- Of the 928 participants, 150 were flagged (20%, 14%, and 15% in the studies respectively). After human review, 80 were rejected as cheaters (10%, 8%, and 7% in the studies respectively). The rejected group outperformed the rest of the sample by 0.60, 1.50, and 1.12 standard deviations in the studies respectively. The rejected group's scores were more near ceiling and had lower variance. 
+
+**Relevance: 6/10**
+- Does not utilize multimodal data sources or ML/DL methods. 
+- Does not conceptualize AI-assisted or AI-agent responding; anomaly status is operationally defined by the detection rules plus reviewer judgment. 
