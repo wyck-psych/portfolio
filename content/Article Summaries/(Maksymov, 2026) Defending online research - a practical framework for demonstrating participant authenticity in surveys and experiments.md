@@ -1,5 +1,4 @@
-
-In a two-part series of articles, [(Maksymov, 2026)](https://doi.org/10.31219/osf.io/hkfje_v1) and [(Rasso, 2026)](https://doi.org/10.31219/osf.io/7w2eu_v2) argue that online surveys and experiments remain defensible in the AI era when researchers report layered and transparent evidence of participant authenticity. The authors provide a framework consisting of 11 post-hoc diagnostics and reporting guidelines. The authors argue that while individual diagnostic indicators are not conclusive on their own, the presence of multiple convergent indicators provides much stronger evidence. The 11 methods include:
+[(Maksymov, 2026)](https://doi.org/10.31219/osf.io/hkfje_v1) argues that online surveys and experiments remain defensible in the AI era when researchers report layered and transparent evidence of participant authenticity. The authors provide a framework consisting of 11 post-hoc diagnostics and reporting guidelines. The authors argue that while individual diagnostic indicators are not conclusive on their own, the presence of multiple convergent indicators provides much stronger evidence. The 11 methods include:
 - **Network level evidence:**
 	- 1) **IP address uniqueness**: What percentage of the IP addresses are unique? In most cases, almost all observations should have unique IP addresses. Some exceptions include studies involving participants in the same organization or students in the same classroom, who may share IP addresses. 
 	- 2) **ASN/ISP diversity**: An IP address is like a street address, while ASN and ISP are like zip codes. In most cases, genuine samples should contain a large number of unique ASNs and ISPs. 
@@ -14,5 +13,3 @@ In a two-part series of articles, [(Maksymov, 2026)](https://doi.org/10.31219/os
 	- 9) **Attention check items**: Attention check items have been shown to be ineffective against AI agents, but should still be included as they can provide useful information about inattentiveness, satisficing, and speeding. 
 	- 10) **Open-ended response quality**: NLP-based tools are useful for flagging text that is likely AI-generated, but should be used cautiously. 
 	- 11) **Longitudinal consistency**: Where applicable, researchers can examine the internal consistency of responses, such as when a participant's claimed experience does not align with the content of their responses, or when their responses do not align with network information. 
-- **Design-time controls:**
-	- 

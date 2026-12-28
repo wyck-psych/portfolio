@@ -4,8 +4,7 @@ title: Digital Garden
 ---
 Welcome to my digital garden! This site consists of interconnected notes on various topics related to my research on detecting AI-assisted and AI-agent response behaviors in online platforms. Use the graph view or the explorer to browse the notes and their connections. On each note, look for the links in blue and the backlinks section to see what other notes are connected. Like a real garden, this site is a living document that is always growing and evolving as I add new ideas and reorganize existing ones. 
 
-**Start here!**
-[[(0) The Big Picture.canvas|The Big Picture]]
+**[[(0.1) The Problem|Start here!]]**
 
 ---
 ### About me
